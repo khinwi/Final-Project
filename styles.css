@@ -391,7 +391,24 @@ header .row{
 .steps__img--container{
     width:50%;
     display: flex;
-    justify-content: center;
+    position:relative;
+    z-index:2;
+}
+.steps__img{
+    z-index:1;
+}
+.steps__grid{
+    width:160px;
+    height:160px;
+    z-index:0;
+    transform: translateX(-50%);
+    position:absolute;
+    left:50%;
+    bottom:-80px;
+    fill:rgb(100,21,255,0.1);
+    display:block;
+    opacity:0.8;
+    color:rgba(100,21,255);
 }
 /*Values*/
 
